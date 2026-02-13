@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffccd5;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        #image {
+            display: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Will you be my Valentine? 💖</h1>
+    
+    <button onclick="showImage()">Yes 💕</button>
+    <button onclick="alert('Think again 😘')">No 😜</button>
+
+    <div id="image">
+        <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="300">
+        <h2>Yayyyy!!! I love you ❤️</h2>
+    </div>
+
+    <script>
+        function showImage() {
+            document.getElementById("image").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
